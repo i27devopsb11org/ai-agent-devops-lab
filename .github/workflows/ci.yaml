@@ -1,0 +1,14 @@
+name: Application CI
+on: workflow_dispatch
+jobs:
+    test:
+        runs-on: ubuntu-latest
+        steps:
+        - name: Checkout Code 
+          uses: actions/checkout@v4
+        - name: Setup Python
+          uses: actions/setup-python@v7
+          with:
+            python-version: '3.13' 
+        - name: Run unit test cases
+          run: python -m unitest -v 
