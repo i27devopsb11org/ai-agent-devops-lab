@@ -7,7 +7,7 @@ class TestHealthCheck(unittest.TestCase):
     def test_unhealthy_application(self):
         self.assertFalse(health_check(500))
     def test_unavailable_application(self):
-        self.assertFakse(health_check(503))
+        self.assertFalse(health_check(503))
 
 if __name__ == "__main__":
     unittest.main()
